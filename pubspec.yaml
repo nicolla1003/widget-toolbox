@@ -1,0 +1,38 @@
+name: widget_toolbox
+description: "Beautiful customizable home screen widgets."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.9
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Widget bridge
+  home_widget: ^0.7.0
+
+  # State management
+  flutter_riverpod: ^2.6.1
+
+  # Local persistence
+  shared_preferences: ^2.3.3
+
+  # In-app purchases
+  purchases_flutter: ^8.3.3
+
+  # Utils
+  intl: ^0.20.1
+  flutter_colorpicker: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/quotes.json
